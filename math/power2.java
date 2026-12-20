@@ -1,3 +1,5 @@
+//leetcode problem:-231
+
 import java.util.*;
 public class power2 {
     public static void power(int n){

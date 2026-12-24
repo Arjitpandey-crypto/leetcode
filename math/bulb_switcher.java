@@ -1,4 +1,4 @@
-
+//leetcode problem:-319
 import java.util.*;
 public class bulb_switcher {
 public static int bulb(int n){
